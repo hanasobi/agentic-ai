@@ -1,0 +1,6 @@
+langchain-anthropic
+langchain-community
+langchain-mcp-adapters
+langgraph
+python-dotenv
+tavily-python

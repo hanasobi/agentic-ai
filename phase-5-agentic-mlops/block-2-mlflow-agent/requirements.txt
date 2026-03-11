@@ -1,0 +1,6 @@
+langchain-anthropic
+langchain-mcp-adapters
+langgraph
+mlflow
+mcp[cli]
+python-dotenv

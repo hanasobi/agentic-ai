@@ -1,0 +1,4 @@
+# Block 1.1: Keine externen Abhaengigkeiten
+# agent_anatomy.py nutzt nur stdlib (typing, dataclasses)
+# Tests:
+pytest>=8.0.0

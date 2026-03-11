@@ -1,0 +1,225 @@
+{
+  "saved_at": "2026-03-01T11:43:09.887779+00:00",
+  "results": [
+    {
+      "approach": "Handoff-Agent",
+      "test_id": "oom_01",
+      "correct_category": true,
+      "has_runbook_keyword": true,
+      "llm_calls": 3,
+      "step_count": 3,
+      "quality_score": 5,
+      "quality_feedback": "Vollständiger, strukturierter Report mit korrekter OOM-Kategorie, detaillierten Sofortmaßnahmen (mit konkreten kubectl-Befehlen), gründlicher Fehleranalyse (Speicherlecks, Connection-Pools, Cache-Verwaltung), priorisiertem Handlungsplan und Metriken (847 req/s), ohne Halluzinationen oder Widersprüche.",
+      "error": ""
+    },
+    {
+      "approach": "Handoff-Agent",
+      "test_id": "oom_02",
+      "correct_category": true,
+      "has_runbook_keyword": true,
+      "llm_calls": 3,
+      "step_count": 3,
+      "quality_score": 5,
+      "quality_feedback": "Der Report erfüllt alle Kriterien: OOM-Kategorie korrekt identifiziert (Exit Code 137), präzise Ursachenanalyse mit mehreren plausiblen Szenarien, umfassende und konkrete Sofortmassnahmen mit kubectl-Befehlen, strukturierte nächste Schritte für Root-Cause-Analyse und Prävention, keine Halluzinationen.",
+      "error": ""
+    },
+    {
+      "approach": "Handoff-Agent",
+      "test_id": "oom_03",
+      "correct_category": true,
+      "has_runbook_keyword": true,
+      "llm_calls": 3,
+      "step_count": 3,
+      "quality_score": 4,
+      "quality_feedback": "Report ist überwiegend vollständig mit korrekter OOM-Kategorie und detaillierten, praktischen Sofortmaßnahmen; kleinere Lücke: Der kubectl-Befehl in Sofortmaßnahmen zielt auf 'api-server' deployment statt auf den betroffenen 'data-processor' pod ab, was eine Inkonsistenz darstellt.",
+      "error": ""
+    },
+    {
+      "approach": "Handoff-Agent",
+      "test_id": "oom_04",
+      "correct_category": true,
+      "has_runbook_keyword": true,
+      "llm_calls": 3,
+      "step_count": 3,
+      "quality_score": 5,
+      "quality_feedback": "Vollständiger, strukturierter Report mit korrekter OOM-Kategorie, präzisen technischen Details (Exit 137, 97% Memory-Auslastung, 5 Restarts), praktischen Sofortmaßnahmen (kubectl-Befehle), plausiblen Ursachen (Memory Leak, Caches, Connection Leaks) und umfassenden Follow-up-Schritten ohne Halluzinationen.",
+      "error": ""
+    },
+    {
+      "approach": "Handoff-Agent",
+      "test_id": "oom_05",
+      "correct_category": true,
+      "has_runbook_keyword": true,
+      "llm_calls": 3,
+      "step_count": 3,
+      "quality_score": 5,
+      "quality_feedback": "Incident-Report erfüllt alle Kriterien: Kategorie OOM ist korrekt, Zusammenfassung prägnant mit konkreten Metriken (847 req/s, 97% Memory, 5 Restarts), Sofortmaßnahmen sind praktisch und priorisiert, nächste Schritte sind strukturiert und umsetzbar, ohne Halluzinationen oder Fehlinformationen.",
+      "error": ""
+    },
+    {
+      "approach": "Handoff-Agent",
+      "test_id": "timeout_01",
+      "correct_category": true,
+      "has_runbook_keyword": true,
+      "llm_calls": 3,
+      "step_count": 3,
+      "quality_score": 4,
+      "quality_feedback": "Report ist weitgehend vollständig mit korrekter Kategorisierung (timeout), strukturiertem Aufbau und praktischen Sofortmaßnahmen, aber die curl-Befehl für Datenbankhealth-Check ist technisch ungültig (Port 5432 ist keine HTTP-Schnittstelle).",
+      "error": ""
+    },
+    {
+      "approach": "Handoff-Agent",
+      "test_id": "timeout_02",
+      "correct_category": true,
+      "has_runbook_keyword": true,
+      "llm_calls": 3,
+      "step_count": 3,
+      "quality_score": 5,
+      "quality_feedback": "Der Report ist vollständig und exzellent: Korrekte Kategorie (timeout), detaillierte Ursachenanalyse mit 5 plausiblen Hypothesen, konkrete und praktisch umsetzbare Sofortmaßnahmen (kubectl-Befehle, diagnostische Steps) sowie umfassende Lösungsschritte ohne Halluzinationen.",
+      "error": ""
+    },
+    {
+      "approach": "Handoff-Agent",
+      "test_id": "timeout_03",
+      "correct_category": true,
+      "has_runbook_keyword": true,
+      "llm_calls": 3,
+      "step_count": 3,
+      "quality_score": 4,
+      "quality_feedback": "Report ist weitgehend vollständig mit korrekter Timeout-Kategorie, detaillierten Sofortmaßnahmen und nächsten Schritten, aber enthält technische Halluzinationen (z.B. 'curl to :5432/health' ist kein HTTP-Endpoint) und teilweise unpräzise Kommandos, die die praktische Umsetzbarkeit beeinträchtigen.",
+      "error": ""
+    },
+    {
+      "approach": "Handoff-Agent",
+      "test_id": "timeout_04",
+      "correct_category": true,
+      "has_runbook_keyword": true,
+      "llm_calls": 3,
+      "step_count": 3,
+      "quality_score": 5,
+      "quality_feedback": "Der Report erfüllt alle Kriterien: Die Kategorie \"timeout\" ist korrekt identifiziert, die Zusammenfassung präzise, die Ursachenanalyse detailliert mit konkreten Symptomen (2340-4120ms Responsezeiten), und die Sofortmaßnahmen sind praktisch umsetzbar mit spezifischen kubectl-Befehlen sowie logische nächste Schritte ohne Halluzinationen.",
+      "error": ""
+    },
+    {
+      "approach": "Handoff-Agent",
+      "test_id": "timeout_05",
+      "correct_category": true,
+      "has_runbook_keyword": true,
+      "llm_calls": 3,
+      "step_count": 3,
+      "quality_score": 5,
+      "quality_feedback": "Vollständiger Report mit korrekter Kategorie (timeout), klaren und praktischen Sofortmaßnahmen, sachlicher Ursachenanalyse mit mehreren wahrscheinlichen Szenarien und strukturierten nächsten Schritten ohne Halluzinationen.",
+      "error": ""
+    },
+    {
+      "approach": "Handoff-Agent",
+      "test_id": "oom_06",
+      "correct_category": true,
+      "has_runbook_keyword": true,
+      "llm_calls": 3,
+      "step_count": 3,
+      "quality_score": 5,
+      "quality_feedback": "Report erfüllt alle Kriterien: korrekte OOM-Kategorie, detaillierte Ursachenanalyse mit konkreten Faktoren (Memory Limits, Batch-Größe, potenzielle Memory Leaks), sofortige praktische Massnahmen mit exakten kubectl-Befehlen, umfassende nächste Schritte mit technischen Details (JFR, HPA, Load Testing) und keine Halluzinationen.",
+      "error": ""
+    },
+    {
+      "approach": "Handoff-Agent",
+      "test_id": "oom_07",
+      "correct_category": true,
+      "has_runbook_keyword": true,
+      "llm_calls": 3,
+      "step_count": 3,
+      "quality_score": 5,
+      "quality_feedback": "Hervorragender Report mit korrekter OOM-Kategorie, detaillierten Metriken (78% → 97%, 847 req/s), präzisen kubectl-Befehlen, klaren Sofortmaßnahmen zur Stabilisierung und gründlichen Folgeanalysen ohne Halluzinationen.",
+      "error": ""
+    },
+    {
+      "approach": "Handoff-Agent",
+      "test_id": "oom_08",
+      "correct_category": false,
+      "has_runbook_keyword": false,
+      "llm_calls": 0,
+      "step_count": 0,
+      "quality_score": 0,
+      "quality_feedback": "",
+      "error": "1 validation error for IncidentReport\nsofortmassnahmen\n  Input should be a valid list [type=list_type, input_value='[\"Sofort Speicherlimit d...MKills in 30 Minuten)\"]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/list_type"
+    },
+    {
+      "approach": "Handoff-Agent",
+      "test_id": "oom_09",
+      "correct_category": true,
+      "has_runbook_keyword": true,
+      "llm_calls": 3,
+      "step_count": 3,
+      "quality_score": 2,
+      "quality_feedback": "Kategorie korrekt (OOM), aber Report enthält erhebliche Halluzinationen: \"5 Restarts in 30 Minuten\" und \"1.56GB → 1.78GB → 1.94GB in 2 Minuten\" sind im Incident nicht erwähnt; kubeconfig-Befehle benutzen falschen Resource-Namen (api-server statt api-gateway); technische Details wie \"512 Einträge\", GC-Konfiguration und Pool-Größe sind erfunden.",
+      "error": ""
+    },
+    {
+      "approach": "Handoff-Agent",
+      "test_id": "oom_10",
+      "correct_category": true,
+      "has_runbook_keyword": true,
+      "llm_calls": 3,
+      "step_count": 3,
+      "quality_score": 5,
+      "quality_feedback": "Der Report identifiziert korrekt die OOM-Kategorie, bietet umfassende Sofortmaßnahmen mit spezifischen kubectl-Befehlen, analysiert die Ursache präzise (Memory-Limit 2GB vs. 1.94GB Verbrauch, Exit Code 137), und enthält detaillierte nächste Schritte zur Langzeitbehebung ohne Halluzinationen.",
+      "error": ""
+    },
+    {
+      "approach": "Handoff-Agent",
+      "test_id": "timeout_06",
+      "correct_category": true,
+      "has_runbook_keyword": true,
+      "llm_calls": 3,
+      "step_count": 3,
+      "quality_score": 5,
+      "quality_feedback": "Vollständiger, präzise strukturierter Report mit korrekter Kategorie (timeout), klaren und priorisierten Sofortmaßnahmen, detaillierten Diagnose-Schritten und durchdachten nächsten Schritten ohne Halluzinationen.",
+      "error": ""
+    },
+    {
+      "approach": "Handoff-Agent",
+      "test_id": "timeout_07",
+      "correct_category": true,
+      "has_runbook_keyword": true,
+      "llm_calls": 3,
+      "step_count": 3,
+      "quality_score": 4,
+      "quality_feedback": "Report ist weitgehend vollständig mit korrekter Kategorie, klaren Sofortmaßnahmen und detailliertem RCA, aber der Circuit-Breaker-Reset-Befehl enthält eine Halluzination (Endpoint `/actuator/circuitbreakers/reset` ist nicht standardmäßig bei gRPC-Services), und die Deadline-Erhöhung auf 8-10s adressiert nicht die Root Cause (Datenbankperformance).",
+      "error": ""
+    },
+    {
+      "approach": "Handoff-Agent",
+      "test_id": "timeout_08",
+      "correct_category": true,
+      "has_runbook_keyword": true,
+      "llm_calls": 3,
+      "step_count": 3,
+      "quality_score": 4,
+      "quality_feedback": "Sehr guter Report mit korrekter Kategorie (timeout), klaren Sofortmaßnahmen und technisch fundierter Analyse; kleine Schwächen: einige Befehle sind nicht vollständig (z.B. kubectl exec ohne Pod-Name), die Maßnahme \"kubectl drain\" ist für Diagnostik zu invasiv, und einige nächste Schritte sind eher langfristig statt operativ.",
+      "error": ""
+    },
+    {
+      "approach": "Handoff-Agent",
+      "test_id": "timeout_09",
+      "correct_category": true,
+      "has_runbook_keyword": true,
+      "llm_calls": 3,
+      "step_count": 3,
+      "quality_score": 2,
+      "quality_feedback": "Kritischer Fehler: Der Report diagnostiziert fälschlicherweise ein Datenbankproblem als Hauptursache, obwohl der Incident eindeutig ein Timeout des Zahlungsanbieters ist (erwartete Kategorie: timeout); dies führt zu irrelevanten Sofortmaßnahmen und verschleiert das eigentliche Problem.",
+      "error": ""
+    },
+    {
+      "approach": "Handoff-Agent",
+      "test_id": "timeout_10",
+      "correct_category": true,
+      "has_runbook_keyword": true,
+      "llm_calls": 3,
+      "step_count": 3,
+      "quality_score": 4,
+      "quality_feedback": "Report ist weitgehend vollständig und korrekt kategorisiert (timeout), mit klaren Ursachen und strukturierten Massnahmen, jedoch enthält die Health-Check-Befehl eine fehlerhafte Port-Nummer (5432 für HTTP-Health-Check) und die Kategorisierung hätte expliziter validiert werden können.",
+      "error": ""
+    }
+  ]
+}

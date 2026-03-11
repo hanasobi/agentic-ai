@@ -1,0 +1,20 @@
+2024-01-15 03:42:01 INFO  [api-server] Starting service on port 8080
+2024-01-15 03:42:03 INFO  [api-server] Connected to database (pool_size=10)
+2024-01-15 03:42:05 INFO  [api-server] Health check OK
+2024-01-15 03:44:12 INFO  [api-server] Processing 847 requests/s
+2024-01-15 03:44:58 WARN  [api-server] Memory usage at 78% (1.56GB / 2GB)
+2024-01-15 03:45:21 WARN  [api-server] Memory usage at 89% (1.78GB / 2GB)
+2024-01-15 03:45:44 ERROR [api-server] Memory usage at 97% (1.94GB / 2GB) - approaching limit
+2024-01-15 03:45:51 ERROR [api-server] Failed to allocate memory for request batch (size=512)
+2024-01-15 03:45:52 ERROR [api-server] Failed to allocate memory for request batch (size=512)
+2024-01-15 03:45:53 FATAL [api-server] Out of memory - process terminating
+2024-01-15 03:45:53 INFO  [kubernetes] Container api-server OOMKilled (exit code 137)
+2024-01-15 03:45:53 INFO  [kubernetes] Restarting container (restart #4 in last 30 minutes)
+2024-01-15 03:45:58 INFO  [api-server] Starting service on port 8080
+2024-01-15 03:46:01 INFO  [api-server] Connected to database (pool_size=10)
+2024-01-15 03:46:03 INFO  [api-server] Health check OK
+2024-01-15 03:48:09 WARN  [api-server] Memory usage at 81% (1.62GB / 2GB)
+2024-01-15 03:48:31 ERROR [api-server] Memory usage at 95% (1.90GB / 2GB) - approaching limit
+2024-01-15 03:48:33 FATAL [api-server] Out of memory - process terminating
+2024-01-15 03:48:33 INFO  [kubernetes] Container api-server OOMKilled (exit code 137)
+2024-01-15 03:48:33 INFO  [kubernetes] Restarting container (restart #5 in last 30 minutes)

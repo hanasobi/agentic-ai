@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+# Agent-Abhaengigkeiten (auch in Phase 3 + Phase 4 Block 3 benoetigt)
+langchain-anthropic
+langgraph
+pydantic

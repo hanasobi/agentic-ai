@@ -1,0 +1,20 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: mlflow-agent
+  namespace: argocd
+  finalizers:
+  - resources-finalizer.argocd.argoproj.io
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/hanasobi/agentic-ai.git
+    targetRevision: HEAD
+    path: phase-5-agentic-mlops/block-4-tracing/k8s
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: ml-models
+  syncPolicy:
+    automated:
+      prune: true      # removes resources that no longer exist in Git
+      selfHeal: true   # overrides manual kubectl changes

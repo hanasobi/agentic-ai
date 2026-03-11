@@ -1,0 +1,63 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mlflow-agent
+  namespace: ml-models
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: mlflow-agent
+  template:
+    metadata:
+      labels:
+        app: mlflow-agent
+    spec:
+      serviceAccountName: workflow-sa
+      containers:
+        - name: mlflow-agent
+          image: <ACCOUNT_ID>.dkr.ecr.<REGION>.amazonaws.com/mlflow-agent:vllm
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8080
+          envFrom:
+            - configMapRef:
+                name: mlflow-agent-config
+          env:
+            # Kein ANTHROPIC_API_KEY -- LLM laeuft lokal via vLLM
+            - name: LANGFUSE_PUBLIC_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: langfuse-agent-secrets
+                  key: LANGFUSE_PUBLIC_KEY
+            - name: LANGFUSE_SECRET_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: langfuse-agent-secrets
+                  key: LANGFUSE_SECRET_KEY
+          volumeMounts:
+            - name: sessions-db
+              mountPath: /data
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8080
+            initialDelaySeconds: 30
+            periodSeconds: 10
+      volumes:
+        - name: sessions-db
+          persistentVolumeClaim:
+            claimName: mlflow-agent-sessions
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: mlflow-agent-sessions
+  namespace: ml-models
+spec:
+  storageClassName: gp3
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 1Gi

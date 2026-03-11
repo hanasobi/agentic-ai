@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+langchain-anthropic
+langchain-mcp-adapters
+langgraph
+langgraph-checkpoint-sqlite
+aiosqlite
+mlflow
+mcp[cli]
+python-dotenv

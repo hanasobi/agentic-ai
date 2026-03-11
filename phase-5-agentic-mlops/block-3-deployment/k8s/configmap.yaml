@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mlflow-agent-config
+  namespace: ml-models
+data:
+  # Cluster-interner MLflow-Endpunkt -- kein Port-Forwarding noetig
+  MLFLOW_TRACKING_URI: "http://mlflow.ai-platform.svc.cluster.local:80"
+  MCP_SERVER_PATH: "/app/mlflow_server.py"
+  DB_PATH: "/data/sessions.db"
+  # Langfuse -- Public Key kommt aus Secret (kein Geheimnis)
+  LANGFUSE_HOST: "http://langfuse-web.ai-platform.svc.cluster.local"

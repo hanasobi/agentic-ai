@@ -1,0 +1,26 @@
+version: "3.9"
+
+services:
+  incident-agent:
+    build:
+      context: ../../..   # agentic-ai/ (Projekt-Root)
+      dockerfile: phase-4-production/block-4-deployment/Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
+
+# In Produktion: Redis-Service fuer Job-Tracking ergaenzen
+# redis:
+#   image: redis:7-alpine
+#   ports:
+#     - "6379:6379"

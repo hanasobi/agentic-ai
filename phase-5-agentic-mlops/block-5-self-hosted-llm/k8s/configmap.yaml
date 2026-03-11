@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mlflow-agent-config
+  namespace: ml-models
+data:
+  # MLflow
+  MLFLOW_TRACKING_URI: "http://mlflow.ai-platform.svc.cluster.local:80"
+  MCP_SERVER_PATH: "/app/mlflow_server.py"
+  DB_PATH: "/data/sessions.db"
+  # Langfuse
+  LANGFUSE_HOST: "http://langfuse-web.ai-platform.svc.cluster.local:3000"
+  # vLLM -- interner Cluster-Endpunkt
+  VLLM_BASE_URL: "http://vllm-qwen25-7b.ml-models.svc.cluster.local:8000/v1"
+  VLLM_MODEL: "Qwen/Qwen2.5-7B-Instruct-AWQ"
